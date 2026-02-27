@@ -1,0 +1,7 @@
+create table if not exists public.labels (
+  id uuid primary key default gen_random_uuid(),
+  workspace_id uuid not null references public.workspaces (id) on delete cascade,
+  name text not null check (char_length(trim(name)) between 1 and 100),
+  color text not null,
+  unique (workspace_id, name)
+);
