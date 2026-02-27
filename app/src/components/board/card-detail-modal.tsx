@@ -254,7 +254,7 @@ export function CardDetailModal() {
 
           <div className="grid grid-cols-6  gap-6 p-6">
             {/* Main column */}
-            <div className="space-y-6 col-span-5">
+            <div className="space-y-6 col-span-4">
               {/* Description */}
               <div className="space-y-2">
                 <div className="flex items-center gap-2">
@@ -384,7 +384,7 @@ export function CardDetailModal() {
             </div>
 
             {/* Sidebar */}
-            <div className="space-y-4 col-span-1">
+            <div className="space-y-4 col-span-2">
               {/* Due date */}
               <div className="space-y-1">
                 <div className="flex items-center gap-2">
